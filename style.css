@@ -1,0 +1,160 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+
+.container {
+    width: 900px;
+    margin: 30px auto;
+}
+
+
+.form-box {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+
+.title {
+    margin-top: 0;
+    color: #333;
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+    color: #333;
+}
+
+
+.message {
+    color: green;
+    font-weight: bold;
+}
+
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+
+.form-group input[type="text"],
+.form-group input[type="file"],
+.form-group input[list] {
+    width: 95%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+
+.button-group {
+    margin-top: 15px;
+}
+
+.btn {
+    padding: 8px 15px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.primary {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.primary:hover {
+    background-color: #0056b3;
+}
+
+.cancel {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+.cancel:hover {
+    background-color: #545b62;
+}
+
+
+.divider {
+    margin: 30px 0;
+}
+
+
+.table-box {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.data-table th {
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+}
+
+.data-table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.data-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+
+.table-img {
+    width: 60px;
+}
+
+
+.action-link {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.edit {
+    color: #28a745;
+}
+
+.delete {
+    color: #dc3545;
+}
+
+
+.report-link {
+    text-decoration: none;
+    font-weight: bold;
+    color: #007bff;
+}
+
+.report-link:hover {
+    text-decoration: underline;
+}
+
+.report-link{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
